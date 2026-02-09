@@ -5,9 +5,8 @@ steps:
     command: echo "Platform={{matrix.platform}} Arch={{matrix.arch}}"
     matrix:
       setup:
-        arch: []
-        platform: []
+        arch: ["arm64"]
+        platform: ["mac"]
       adjustments:
         - with: { arch: "x86_64", platform: "mac" }
         - with: { arch: "x64", platform: "windows" }
-        - with: { arch: "x64" }
